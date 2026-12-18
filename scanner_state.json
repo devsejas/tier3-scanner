@@ -1,5 +1,5 @@
 {
-  "_cycle_count": 9213,
+  "_cycle_count": 9214,
   "BTCUSDT": {
     "long": false,
     "short": false
@@ -69,12 +69,12 @@
     "short": false
   },
   "BTTUSDT": {
-    "long": false,
+    "long": true,
     "short": false
   },
   "FLOWUSDT": {
     "long": false,
-    "short": false
+    "short": true
   },
   "SPELLUSDT": {
     "long": false,
