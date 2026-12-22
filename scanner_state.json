@@ -1,5 +1,5 @@
 {
-  "_cycle_count": 9232,
+  "_cycle_count": 9233,
   "BTCUSDT": {
     "long": false,
     "short": false
@@ -30,7 +30,7 @@
   },
   "LINKUSDT": {
     "long": false,
-    "short": false
+    "short": true
   },
   "ONDOUSDT": {
     "long": false,
@@ -46,7 +46,7 @@
   },
   "RIFUSDT": {
     "long": false,
-    "short": false
+    "short": true
   },
   "FILUSDT": {
     "long": false,
