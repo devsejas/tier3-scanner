@@ -1,5 +1,5 @@
 {
-  "_cycle_count": 9247,
+  "_cycle_count": 9248,
   "BTCUSDT": {
     "long": false,
     "short": false
@@ -98,7 +98,7 @@
   },
   "OKBUSDT": {
     "long": false,
-    "short": false
+    "short": true
   },
   "KSMUSDT": {
     "long": false,
