@@ -1,5 +1,5 @@
 {
-  "_cycle_count": 9253,
+  "_cycle_count": 9254,
   "BTCUSDT": {
     "long": false,
     "short": false
@@ -170,7 +170,7 @@
   },
   "TRACUSDT": {
     "long": false,
-    "short": true
+    "short": false
   },
   "CGPTUSDT": {
     "long": false,
