@@ -1,5 +1,5 @@
 {
-  "_cycle_count": 9271,
+  "_cycle_count": 9272,
   "BTCUSDT": {
     "long": false,
     "short": false
@@ -126,7 +126,7 @@
   },
   "CAKEUSDT": {
     "long": false,
-    "short": true
+    "short": false
   },
   "SUNUSDT": {
     "long": false,
